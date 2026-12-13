@@ -2449,7 +2449,7 @@ const WALL_MODES = [{img:0}, {t:7}, {t:5}, {t:6}, {t:2}, {img:1}, {img:2}, {img:
 // The wall spells out the milestone itself big (wall: '\\n' breaks the rows), the number that matters (note) under it,
 // and the date smallest and dimmer at the bottom.
 const MILESTONES = [
-  { date:'Summer 2024', title:'Fiverr', text:'My first paid automation work, over the summer holidays. 31 orders, rated 5.0.', wall:'FIVERR', note:'31 ORDERS · 5.0 RATING',
+  { date:'Summer 2024', title:'Fiverr', text:'Where it started: my first paid automation work, over the summer holidays of 2024. 31 orders, rated 5.0.', wall:'FIVERR', note:'WHERE IT STARTED',
     // real reviews from the Fiverr account, word for word (shortened to one sentence each); they take turns in the list
     quotes:[['Peter really knows what he is doing.', 'illustrative818'], ['I was asking for things that are far from typical, and he made it happen.', 'wizard1960'],
             ['Peter really didn’t miss a detail.', 'rafasegovia'], ['So dedicated and creative.', 'kmj123456'], ['He made everything incredibly easy for us.', 'avgroup01']] },
@@ -2462,7 +2462,7 @@ const MILESTONES = [
   { date:'May 2026', title:'An office', text:'Got an office of my own, on Arbesovo náměstí in Smíchov, Prague.', wall:'OFFICE', note:'SMÍCHOV · PRAGUE', photo:'office' },
   { date:'Jun 2026', title:'Self-employed', text:'Registered my own business, still sixteen.', wall:'SELF-\nEMPLOYED', note:'AT 16' },
   { date:'Sep 2026', title:'Second place', text:'Cursor Hackathon, Prague. Eighty projects, five hours each.', wall:'2ND\nPLACE', note:'OF 80' },
-  { date:'Now', title:'Hundreds of phones', text:'A fleet that runs around the clock.', wall:'500+\nPHONES' }
+  { date:'Now', title:'A million runs', text:'Over a million automation runs on real phones, around the clock.', wall:'1M+\nRUNS' }
 ];
 const ROAD_ST = 12; // story time where the "So far" chapter (section 6) starts holding
 const tlList = document.querySelector('.tl-list'), tlEl = document.querySelector('.tl');
